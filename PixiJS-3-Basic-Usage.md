@@ -13,7 +13,7 @@ This page details basic Spine animation usage with PixiJS v3.
 - [Walking](http://pixijs.github.io/examples/index.html?s=spine&f=spineboy.js&title=Walking%20Animation)
 
 **Dragon**
-```
+```javascript
 var renderer = PIXI.autoDetectRenderer(800, 600);
 document.body.appendChild(renderer.view);
 
