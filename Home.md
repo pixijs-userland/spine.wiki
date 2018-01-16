@@ -7,4 +7,5 @@ Welcome to the pixi-spine wiki!
 
 
 **Upstream**
+
 The runtime is based on [EsotericSoftware spine-ts](https://github.com/EsotericSoftware/spine-runtimes/tree/3.6/spine-ts) but does not use it as a dependency.
